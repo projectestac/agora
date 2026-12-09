@@ -4,7 +4,65 @@ More information on each of the fixes can be found in the project
 development home at https://github.com/projectestac/agora
 
 
-Changes 26.11.09
+Changes 26.12.10
+---------------------------------------------------------------------------------------
+MOODLE
+- Upgraded Moodle to version 4.5.17
+- Updated langpacks
+- c4l: Upgraded tiny plugin
+- cloze: Upgraded atto plugin
+- cloze: Upgraded tiny plugin
+- fontcolor: Upgraded tiny plugin
+- Wiris: Upgraded tiny plugin
+- Wiris: Updated filter
+- completion_progress: Upgraded block
+- OAuth: Upgraded local plugin
+- local_agora: Updated cache definitions for Moodle 4.5.17
+- geogebra: Upgraded question type
+- coderunner: Upgraded question behaviour
+- attendance: Upgraded module
+- board: Upgraded module
+- choicegroup: Upgraded module
+- hotpot: Upgraded module
+- journal: Upgraded module
+- questionnaire: Upgraded module
+- Boost Union: Upgraded theme
+
+NODES
+- Upgraded WordPress to version 7.1.5
+- Reworked some XTEC patches
+- Updated all translations
+- agora-functions: Show upload progress in the media library grid
+- Nodes 2: Replaced Astra's "nothing found" message
+- Nodes 2: Made slider arrows perfect circles
+- Nodes 2: Fixes for compatibility with WordPress 7.1
+- add-to-any: Upgraded plugin
+- blogger-importer: Upgraded plugin
+- getwid: Upgraded plugin
+- import-users-from-csv-with-meta: Escaped translated strings in export page JavaScript
+- tinymce-advanced: Upgraded plugin
+- wordpress-importer: Upgraded plugin
+- Theme reactor: Removed references to removed plugins
+
+PORTAL
+- Laravel Framework: Upgraded to version 13.46.0
+- Laravel Datatables Oracle: Upgraded to version 13.3.2
+- Laravel Permission: Upgraded to version 8.6.1
+- Laravel Socialite: Upgraded to version 5.33.0
+- Removed unused packages: Laravel Breeze, Sail and Ignition
+- Removed Laravel Sanctum
+- Batch: Fixed URLs built in JavaScript after Laravel 13 started encoding route parameters
+- Config database: Added compatibility with PHP 8.5
+- Files: Made the allowed extensions check case-insensitive
+- MyAgora: Changed file deletion to DELETE with CSRF token. Fixed XSS in deletion confirmation
+- MyAgora: Encoded file name in redirect after upload
+- MyAgora: Fixed path traversal in repository file upload, download and delete
+- MyAgora: Validated upload extension on the server
+- Routes: Removed unimplemented instance routes
+- Routes: Required authentication for queries, search, managers list and request details.
+
+
+Changes 26.11.16
 ---------------------------------------------------------------------------------------
 MOODLE
 - Upgraded Moodle to version 4.5.16
