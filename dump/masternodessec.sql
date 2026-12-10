@@ -40592,7 +40592,7 @@ INSERT INTO `wp_options` (`option_id`, `option_name`, `option_value`, `autoload`
 (11699, 'getwid_instagram_token', '', 'yes'),
 (11700, 'getwid/map::disabled', '', 'yes'),
 (11701, 'getwid_google_api_key', '', 'yes'),
-(11702, 'getwid/media-text-slider::disabled', '1', 'yes'),
+(11702, 'getwid/media-text-slider::disabled', '', 'yes'),
 (11703, 'getwid/person::disabled', '', 'yes'),
 (11704, 'getwid/post-carousel::disabled', '', 'yes'),
 (11705, 'getwid/post-slider::disabled', '1', 'yes'),
