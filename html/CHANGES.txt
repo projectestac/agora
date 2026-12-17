@@ -4,6 +4,19 @@ More information on each of the fixes can be found in the project
 development home at https://github.com/projectestac/agora
 
 
+Changes 26.12.17
+---------------------------------------------------------------------------------------
+MOODLE
+- Boost Union: Added XTEC customizations to theme
+- Local Àgora: Added script to customize Boost Union's configuration
+
+NODES
+- xtec lib: Added script to add an index on wp_stats.datetime
+
+PORTAL
+- Stats: Added index on clientcode and yearmonth to agoraportal_moodle2_stats_month
+
+
 Changes 26.12.10
 ---------------------------------------------------------------------------------------
 MOODLE
